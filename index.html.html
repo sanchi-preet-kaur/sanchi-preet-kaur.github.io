@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sanchi Preet Kaur | Portfolio</title>
+<meta name="claude:search" content="A dark personal portfolio website for a computer science student seeking software, Generative AI and machine learning internships. It shows skills, internship experience, projects, education, certifications and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060914;--panel:#0d1326;--line:#222c4d;--ink:#eef1ff;--muted:#a3acce;--violet:#a78bfa;--blue:#60a5fa;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+body{background:var(--bg) radial-gradient(900px 600px at 85% 0,#2a1b5c66,transparent),radial-gradient(800px 500px at 0 30%,#0f2a5c55,transparent);color:var(--ink);font:400 1rem/1.65 Figtree,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+h2{font-size:2rem;margin-bottom:1.5rem}h3{font-size:1.2rem}
+a{color:var(--blue);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+.wrap,section,footer{max-width:1080px;margin:auto;padding-left:1.25rem;padding-right:1.25rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:#060914e6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:.8rem;padding-bottom:.8rem}
+nav b{font-family:"Bricolage Grotesque",sans-serif;white-space:nowrap}
+nav div{display:flex;gap:1.2rem;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--muted);font-size:.92rem}nav a:hover{color:var(--ink)}
+section{padding-top:4rem;padding-bottom:1rem}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:center;padding-top:5rem}
+h1{font-size:clamp(2.3rem,6vw,4rem);margin:.6rem 0 1.2rem;letter-spacing:-.02em}
+.role{color:var(--violet);font-weight:600}
+p,li{color:var(--muted);max-width:68ch}
+.row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem;align-items:center}
+.btn{display:inline-flex;gap:.5rem;align-items:center;padding:.65rem 1.15rem;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-weight:600;transition:.2s}
+.btn:hover{border-color:var(--violet);transform:translateY(-2px)}
+.primary{background:linear-gradient(100deg,#6d4ae0,#2f6fe0);border-color:transparent;color:#fff}
+.pipe{list-style:none;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:1.5rem}
+.pipe li{color:var(--ink);border-left:2px solid var(--violet);padding:0 0 1.1rem 1rem;position:relative}
+.pipe li:last-child{padding-bottom:0;border-color:transparent}
+.pipe li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--blue)}
+.pipe small{display:block;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.25rem}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.5rem;color:var(--ink)}
+a.card{transition:.2s}a.card:hover{border-color:var(--violet);transform:translateY(-3px)}
+.card h3 i{color:var(--violet);margin-right:.5rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
+.tags span{border:1px solid var(--line);border-radius:6px;padding:.15rem .6rem;font-size:.88rem;color:var(--muted)}
+ul.pts{padding-left:1.1rem;margin-top:1rem}
+.contact{text-align:center;padding-bottom:4rem}.contact p{margin:auto}.contact .row{justify-content:center}
+footer{border-top:1px solid var(--line);padding-top:2rem;padding-bottom:2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;color:var(--muted);font-size:.9rem}
+#toast{position:fixed;left:50%;bottom:0;transform:translateX(-50%);margin-bottom:calc(1rem + env(safe-area-inset-bottom,0px));background:var(--panel);border:1px solid var(--violet);border-radius:8px;padding:.7rem 1rem;width:max-content;max-width:90%}
+#toast:empty{display:none}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:3rem}nav{flex-direction:column;align-items:flex-start;gap:.4rem}nav div{max-width:100%}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 100px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<!-- NAVIGATION -->
+<header><nav class="wrap"><b>Sanchi Preet Kaur</b><div>
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+</div></nav></header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+<div>
+<div class="role">Aspiring Software Engineer | Generative AI &amp; Machine Learning Enthusiast</div>
+<h1>Building Intelligent Solutions Through Code and AI.</h1>
+<p>I am a Computer Science and Engineering (Data Science) student passionate about software development, problem-solving, Generative AI and Machine Learning. I enjoy building practical applications and continuously learning new technologies.</p>
+<div class="row">
+<a class="btn primary" href="#projects">View My Projects</a>
+<a class="btn" data-link="resume">Download Resume</a>
+<a class="btn" href="#contact">Contact Me</a>
+<a class="btn" href="https://www.linkedin.com/in/sanchi-preet-kaur-0443b12a4/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+<a class="btn" href="https://github.com/sanchi-preet-kaur" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+</div>
+</div>
+<ol class="pipe" aria-label="How a retrieval-augmented assistant answers">
+<li>Question<small>A user asks in plain language</small></li>
+<li>Embedding<small>The question becomes a vector</small></li>
+<li>FAISS search<small>Relevant document chunks are retrieved</small></li>
+<li>LLM<small>The model reads that context</small></li>
+<li>Answer<small>A reply based on the documents</small></li>
+</ol>
+</section>
+
+<!-- ABOUT -->
+<section id="about"><h2>About me</h2>
+<p>I am pursuing B.Tech in Computer Science and Engineering (Data Science) at Haldia Institute of Technology, with a CGPA of 7.86/10.</p>
+<p>I am interested in Software Engineering, Data Structures and Algorithms, Generative AI, Large Language Models and Machine Learning.</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills"><h2>Technical skills</h2>
+<div class="grid">
+<div class="card"><h3><i class="fas fa-code"></i>Programming languages</h3><div class="tags" data-tags="C++,Python,SQL"></div></div>
+<div class="card"><h3><i class="fas fa-sitemap"></i>Core computer science</h3><div class="tags" data-tags="Data Structures and Algorithms,Object-Oriented Programming,Database Management Systems"></div></div>
+<div class="card"><h3><i class="fas fa-robot"></i>Generative AI and LLMs</h3><div class="tags" data-tags="LangChain,Hugging Face,FAISS,RAG,Vector Embeddings,Semantic Search,Prompt Engineering,LangGraph"></div></div>
+<div class="card"><h3><i class="fas fa-brain"></i>Machine learning</h3><div class="tags" data-tags="TensorFlow,Keras,Artificial Neural Networks,Feature Engineering,Model Evaluation"></div></div>
+<div class="card"><h3><i class="fas fa-screwdriver-wrench"></i>Tools</h3><div class="tags" data-tags="Streamlit,Gradio,FastAPI,NumPy,Pandas,Matplotlib,Git,GitHub,VS Code"></div></div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience"><h2>Internship experience</h2>
+<div class="card">
+<h3>Generative AI &amp; LLM Intern</h3>
+<p>QSpiders CampusConnect, January 2026 – April 2026</p>
+<ul class="pts">
+<li>Completed internship training in Generative AI and Large Language Models.</li>
+<li>Worked with Prompt Engineering, LangChain and AI application development.</li>
+<li>Built RAG systems using embeddings and vector databases.</li>
+<li>Developed AI agents using LangGraph workflows.</li>
+<li>Gained experience deploying applications using Streamlit and FastAPI.</li>
+</ul>
+<div class="row"><a class="btn" data-link="internship">View Certificate</a></div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects"><h2>Projects</h2>
+<div class="grid">
+<article class="card"><h3>Raji AI Support Assistant (LLM + RAG)</h3>
+<div class="tags" data-tags="Python,LangChain,Hugging Face,FAISS,Gradio"></div>
+<ul class="pts">
+<li>Built an AI support assistant that answers questions using retrieved document context.</li>
+<li>Implemented semantic retrieval using FAISS vector search.</li>
+<li>Connected LLMs through LangChain and Hugging Face.</li>
+<li>Created an interactive Gradio interface.</li>
+</ul>
+<div class="row"><a class="btn" data-link="raji"><i class="fab fa-github"></i>GitHub repository</a></div></article>
+<article class="card"><h3>Customer Churn Prediction using Artificial Neural Networks</h3>
+<div class="tags" data-tags="Python,TensorFlow,Keras,Streamlit"></div>
+<ul class="pts">
+<li>Trained an Artificial Neural Network to predict customer churn.</li>
+<li>Performed preprocessing, encoding, feature scaling and exploratory analysis.</li>
+<li>Evaluated model accuracy and tuned parameters.</li>
+<li>Created a Streamlit application for churn predictions.</li>
+</ul>
+<div class="row"><a class="btn" data-link="churn"><i class="fab fa-github"></i>GitHub repository</a></div></article>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education"><h2>Education</h2>
+<div class="grid">
+<div class="card"><h3>Haldia Institute of Technology</h3><p>B.Tech in Computer Science &amp; Engineering (Data Science)<br>2023 – Present<br>CGPA: 7.86/10</p></div>
+<div class="card"><h3>Kanya Gurukul Senior Secondary School</h3><p>Class XII: 82.4% (2022)<br>Class X: 83.0% (2020)</p></div>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications"><h2>Certifications</h2>
+<div class="grid">
+<a class="card" href="https://drive.google.com/file/d/1b1yK0XHkhIufDpC08UVpghjkwtYxORQx/view?usp=sharing" target="_blank" rel="noopener">
+<h3><i class="fas fa-certificate"></i>Introduction to Machine Learning</h3><p>NPTEL – IIT Kharagpur<br>July–September 2025, 8-week course<br>Score: 56%</p><div class="row">View Certificate</div></a>
+<a class="card" href="https://drive.google.com/file/d/1CBoPFW-OgWTHPVrIG52T1__w_YT8-2hQ/view?usp=sharing" target="_blank" rel="noopener">
+<h3><i class="fas fa-certificate"></i>SQL (Advanced)</h3><p>HackerRank<br>Earned: 14 December 2026</p><div class="row">View Certificate</div></a>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact"><h2>Let’s Connect!</h2>
+<p>I am open to Software Development, Generative AI and Machine Learning internship opportunities. Feel free to connect with me.</p>
+<p><br>spk99110@gmail.com</p>
+<div class="row">
+<a class="btn primary" href="mailto:spk99110@gmail.com"><i class="fas fa-envelope"></i>Email</a>
+<a class="btn" href="https://www.linkedin.com/in/sanchi-preet-kaur-0443b12a4/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i>LinkedIn</a>
+<a class="btn" href="https://github.com/sanchi-preet-kaur" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+</div>
+</section>
+</main>
+
+<footer><span>© 2026 Sanchi Preet Kaur</span><span><a href="https://www.linkedin.com/in/sanchi-preet-kaur-0443b12a4/" target="_blank" rel="noopener">LinkedIn</a> &nbsp; <a href="https://github.com/sanchi-preet-kaur" target="_blank" rel="noopener">GitHub</a> &nbsp; <a href="mailto:spk99110@gmail.com">spk99110@gmail.com</a></span></footer>
+<div id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+<script>
+// PASTE YOUR LINKS HERE (between the quotes)
+const LINKS = { resume: "https://drive.google.com/file/d/1f938YLDXNatg0Kl87jB_v49kiqAZtOSi/view?usp=sharing", internship: "", raji: "", churn: "" };
+
+document.querySelectorAll("[data-tags]").forEach(box => {
+  box.dataset.tags.split(",").forEach(t => {
+    const s = document.createElement("span"); s.textContent = t; box.append(s);
+  });
+});
+let timer;
+document.querySelectorAll("[data-link]").forEach(a => {
+  const url = LINKS[a.dataset.link];
+  if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; return; }
+  a.href = "#";
+  a.addEventListener("click", e => {
+    e.preventDefault();
+    const t = document.getElementById("toast");
+    t.textContent = "This link will be added soon.";
+    clearTimeout(timer); timer = setTimeout(() => t.textContent = "", 2500);
+  });
+});
+</script>
+</body>
+</html>
